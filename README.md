@@ -32,13 +32,6 @@
 <ul>
 <li><b><a href="https://github.com/Fidelisss07/Portifolio">Portfolio</a></b> — vitrine dos meus projetos, construida com React e Next.js</li>
 <li><b>AMX Watch</b> — e-commerce completo com pipeline de edicao de imagens via IA</li>
-<li><b>Consulta da Frequencia</b> — bot de voz para Discord com integracao a League of Legends</li>
 </ul>
-
-<h3>GitHub Stats</h3>
-<p align="left">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Fidelisss07&show_icons=true&theme=radical&hide_border=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fidelisss07&layout=compact&theme=radical&hide_border=true" />
-</p>
 
 <p align="center">Aberto a oportunidades de estagio em tecnologia — <a href="https://www.linkedin.com/in/gustavo-fidelis-b17051387">fale comigo</a></p>
