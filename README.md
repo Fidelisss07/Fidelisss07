@@ -1,37 +1,46 @@
 <h1 align="center">Olá, eu sou o Gustavo Fidelis 👋</h1>
-<p align="center">Desenvolvedor Full Stack construindo produtos reais para o mercado brasileiro — do front ao back, sozinho, com foco em simplicidade e escalabilidade.</p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/gustavo-fidelis-b17051387"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://gustavofidelis.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <b>Desenvolvedor Full Stack</b> · Ciência da Computação na FIAP<br>
+  Construo produtos web de ponta a ponta, da interface ao banco de dados, com foco em simplicidade, desempenho e boa experiência de uso.
 </p>
 
-<hr>
+<p align="center">
+  <a href="https://www.linkedin.com/in/gustavo-fidelis-b17051387"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://gustavofidelis.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
+</p>
 
-<h3>Sobre mim</h3>
-<ul>
-<li>Estudante de Ciencia da Computacao na <b>FIAP</b></li>
-<li>Jovem Aprendiz na <b>Santillana Brasil</b></li>
-<li>Construo produtos reais ponta a ponta: e-commerce, SaaS e plataformas web para o mercado brasileiro</li>
-<li>Explorando cada vez mais <b>IA aplicada</b> ao desenvolvimento (Groq, automacoes)</li>
-</ul>
+---
 
-<h3>Stack</h3>
+### Sobre mim
+
+- 🎓 Estudante de Ciência da Computação na **FIAP**
+- 💼 Jovem Aprendiz na **Santillana Brasil**
+- 🛠️ Crio produtos completos para o mercado brasileiro: plataformas educacionais, e-commerce e SaaS
+- 🤖 Aplico IA no desenvolvimento com integrações via Groq e automações
+- 🔭 Neste momento estou evoluindo o **DebugArena**
+
+### Stack
+
 <p align="left">
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,tailwind,supabase,docker,git,vercel" alt="React, Next.js, TypeScript, Node.js, Tailwind CSS, Supabase, Docker, Git, Vercel" />
 </p>
 
-<h3>Projetos em destaque</h3>
-<ul>
-<li><b><a href="https://github.com/Fidelisss07/Portifolio">Portfolio</a></b> — vitrine dos meus projetos, construida com React e Next.js</li>
-<li><b>AMX Watch</b> — e-commerce completo com pipeline de edicao de imagens via IA</li>
-</ul>
+### Projetos em destaque
 
-<p align="center">Aberto a oportunidades de estagio em tecnologia — <a href="https://www.linkedin.com/in/gustavo-fidelis-b17051387">fale comigo</a></p>
+**🐞 [DebugArena](https://github.com/Fidelisss07/DebugArena)** · [ver ao vivo](https://debugarena-omega.vercel.app)
+Plataforma em português para aprender programação investigando bugs. Tem 60 investigações em 8 trilhas (front-end, back-end, segurança, IA, DevOps e outras), uma bancada onde você reescreve o código até os testes passarem e missões de portfólio exportáveis para o VS Code.
+`Next.js` `TypeScript` `Supabase`
+
+**⌚ AMX Watch**
+E-commerce completo com um pipeline de edição de imagens de produto via IA.
+
+**🗂️ [Portfólio](https://github.com/Fidelisss07/Portifolio)** · [ver ao vivo](https://gustavofidelis.vercel.app)
+Vitrine dos meus projetos.
+`React` `Next.js`
+
+---
+
+<p align="center">
+  🟢 <b>Aberto a oportunidades de estágio em tecnologia</b> · <a href="https://www.linkedin.com/in/gustavo-fidelis-b17051387">vamos conversar</a>
+</p>
