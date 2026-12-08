@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="150" viewBox="0 0 960 150" role="img" aria-labelledby="title"><title id="title">Portfólio em WebGL. Uma escultura 3D desenhada no navegador.</title>
+<defs><linearGradient id="bg"><stop stop-color="#151622"/><stop offset="1" stop-color="#282343"/></linearGradient><linearGradient id="a"><stop stop-color="#9f84ff"/><stop offset="1" stop-color="#bca8ff"/></linearGradient><pattern id="p" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#bca8ff" opacity=".21"/></pattern><clipPath id="clip"><rect x="1" y="1" width="958" height="148" rx="14"/></clipPath></defs>
+<g clip-path="url(#clip)">
+ <rect width="960" height="150" fill="url(#bg)"/><rect x="674" width="286" height="150" fill="url(#p)"/>
+ <path d="M1 34v82" stroke="#bca8ff" stroke-width="5"/>
+ <text x="32" y="40" fill="#bca8ff" font-family="DejaVu Sans Mono,monospace" font-size="14" letter-spacing="2">03   /   FRONT-END EXPERIMENTAL</text>
+ <text x="30" y="85" fill="#f2effa" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="38">Portfólio em WebGL</text>
+ <text x="32" y="118" fill="#c8bfd3" font-family="DejaVu Sans,Arial,sans-serif" font-size="19">Uma escultura 3D desenhada no navegador.</text>
+ <path d="M719 112h213M719 38h213M751 18v114m158-114v114" stroke="#3d3658" fill="none" stroke-dasharray="3 5"/><g transform="translate(829 76) rotate(-20)" fill="none"><ellipse rx="78" ry="32" stroke="#8c7cc4"/><ellipse rx="78" ry="32" transform="rotate(30)" stroke="#8c7cc4"/><ellipse rx="78" ry="32" transform="rotate(60)" stroke="#aa94ee"/><ellipse rx="78" ry="32" transform="rotate(90)" stroke="#aa94ee"/><ellipse rx="78" ry="32" transform="rotate(120)" stroke="#aa94ee"/><ellipse rx="78" ry="32" transform="rotate(150)" stroke="#8c7cc4"/><circle cx="-78" r="4" fill="#ded4ff" stroke="none"/></g>
+</g><rect x="1" y="1" width="958" height="148" rx="14" fill="none" stroke="#504870"/></svg>
