@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="150" viewBox="0 0 960 150" role="img" aria-labelledby="title"><title id="title">DebugArena. Aprenda programação investigando bugs.</title>
+<defs><linearGradient id="bg"><stop stop-color="#151622"/><stop offset="1" stop-color="#163326"/></linearGradient><linearGradient id="a"><stop stop-color="#9f84ff"/><stop offset="1" stop-color="#80e5b3"/></linearGradient><pattern id="p" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#80e5b3" opacity=".21"/></pattern><clipPath id="clip"><rect x="1" y="1" width="958" height="148" rx="14"/></clipPath></defs>
+<g clip-path="url(#clip)">
+ <rect width="960" height="150" fill="url(#bg)"/><rect x="674" width="286" height="150" fill="url(#p)"/>
+ <path d="M1 34v82" stroke="#80e5b3" stroke-width="5"/>
+ <text x="32" y="40" fill="#80e5b3" font-family="DejaVu Sans Mono,monospace" font-size="14" letter-spacing="2">01   /   PLATAFORMA EDUCACIONAL</text>
+ <text x="30" y="85" fill="#f2effa" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="38">DebugArena</text>
+ <text x="32" y="118" fill="#c8bfd3" font-family="DejaVu Sans,Arial,sans-serif" font-size="19">Aprenda programação investigando bugs.</text>
+ <rect x="718" y="22" width="207" height="106" rx="11" fill="#111c22" stroke="#3d6254"/><path d="M718 46h207" stroke="#2e453f"/><circle cx="734" cy="34" r="3" fill="#80e5b3"/><circle cx="746" cy="34" r="3" fill="#3d6254"/><circle cx="758" cy="34" r="3" fill="#3d6254"/><path d="M735 64h39m-29 13h63m-63 13h51m-61 13h29" stroke="#749b93" stroke-width="3" stroke-linecap="round"/><circle cx="885" cy="84" r="20" fill="#1a392d" stroke="#547b64"/><path d="m877 84 6 6 11-13" stroke="#80e5b3" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g><rect x="1" y="1" width="958" height="148" rx="14" fill="none" stroke="#34574b"/></svg>
