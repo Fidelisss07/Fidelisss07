@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="352" viewBox="0 0 1280 352" role="img" aria-labelledby="title">
+<title id="title">Gustavo Fidelis — desenvolvimento full stack</title>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10111A"/><stop offset="1" stop-color="#1F1534"/></linearGradient>
+ <linearGradient id="accent" x2="1" y2="1"><stop stop-color="#CAA5FF"/><stop offset="1" stop-color="#8D7BE5"/></linearGradient>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="#997DD7" opacity=".23"/></pattern>
+ <clipPath id="edge"><rect x="1" y="1" width="1278" height="350" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#edge)">
+ <rect width="1280" height="352" fill="url(#bg)"/>
+ <rect x="820" width="460" height="352" fill="url(#dots)"/>
+ <path d="M880 352L1110 0M1070 352L1280 20" stroke="#282139" stroke-width="1"/>
+ <path d="M952 78H1160Q1187 78 1187 105V244Q1187 269 1160 269H952Q925 269 925 244V105Q925 78 952 78Z" fill="#191426" stroke="#4D3A67"/>
+ <path d="M926 121H1186" stroke="#4D3A67"/>
+ <circle cx="947" cy="100" r="4" fill="#A991D1"/><circle cx="962" cy="100" r="4" fill="#64577D"/><circle cx="977" cy="100" r="4" fill="#64577D"/>
+ <g fill="none" stroke="url(#accent)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M1013 170L988 191L1013 212M1058 218L1080 164M1108 170L1133 191L1108 212"/>
+ </g>
+ <rect x="68" y="56" width="50" height="37" rx="9" fill="#241D35" stroke="#68508D"/>
+ <text x="93" y="80" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" font-weight="700" font-size="17" fill="#D9C3FF">GF</text>
+ <text x="134" y="80" font-family="DejaVu Sans Mono,monospace" font-size="16" letter-spacing="2" fill="#C0A4EA">PORTFÓLIO DE DESENVOLVIMENTO</text>
+ <text x="64" y="171" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="76" letter-spacing="-3" fill="#F5F1FF">Gustavo Fidelis</text>
+ <text x="69" y="223" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" fill="#D3CBE4">Software web e automação</text>
+ <path d="M69 263H750" stroke="#443456"/>
+ <text x="69" y="297" font-family="DejaVu Sans Mono,monospace" font-size="18" fill="#D3B8FB">REACT  /  TYPESCRIPT  /  NODE.JS  /  PYTHON</text>
+</g>
+<rect x="1" y="1" width="1278" height="350" rx="22" fill="none" stroke="#49365E" stroke-width="2"/>
+</svg>
