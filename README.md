@@ -1,27 +1,32 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/profile-hero.svg" alt="Gustavo Fidelis · Desenvolvimento de software web e automação" width="100%">
+</p>
 
-# Gustavo Fidelis
+<p align="center">
+  <a href="https://gustavofidelis.vercel.app"><strong>Portfólio ↗</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/gustavo-fidelis-b17051387/"><strong>LinkedIn ↗</strong></a>
+</p>
 
-**Desenvolvimento full stack · Ciência da Computação na FIAP**
-
-Construo aplicações web e ferramentas, da interface à integração com APIs.
-
-[Portfólio](https://gustavofidelis.vercel.app) · [LinkedIn](https://www.linkedin.com/in/gustavo-fidelis-b17051387/)
-
-</div>
+Estudo Ciência da Computação na FIAP. Construo aplicações web de ponta a ponta, de lojas com pagamento e frete integrados a ferramentas de automação em Python.
 
 ## Projetos selecionados
 
-| Projeto | O que construí | Onde ver |
-| :--- | :--- | :--- |
-| **DebugArena** | Plataforma em português para aprender programação investigando bugs. São 60 investigações em oito trilhas e uma bancada que verifica as correções com testes. | [Demo](https://debugarena-omega.vercel.app) · [Código](https://github.com/Fidelisss07/DebugArena) |
-| **Goat Filter** | Aplicativo Windows para ajustar a intensidade das cores e aplicar perfis por jogo, com restauração das configurações originais. | [Site](https://www.goatfilter.xyz) · [Código](https://github.com/Fidelisss07/GOAT-FILTER-) |
-| **Portfólio em WebGL** | Site responsivo com uma escultura 3D procedural, shaders e animações ligadas à rolagem, com suporte a movimento reduzido. | [Código e documentação](https://github.com/Fidelisss07/gustavo-fidelis-portfolio) |
+### 01 / DebugArena
+Uma plataforma para aprender programação investigando bugs. São **60 investigações em oito trilhas**, com uma bancada de código que roda testes para verificar a correção.
 
-## Experiência e ferramentas
+`Next.js` · `TypeScript` &nbsp; | &nbsp; [Abrir demo ↗](https://debugarena-omega.vercel.app) · [Explorar código ↗](https://github.com/Fidelisss07/DebugArena)
 
-- **Santillana Brasil:** jovem aprendiz, com experiência em automatizar tarefas de planilhas com Python.
-- **Projetos web:** já coloquei lojas no ar com integrações de pagamento e frete.
-- **Stack:** React, Next.js, TypeScript, Node.js, APIs REST, SQL, PostgreSQL, Supabase, Python e Git.
+### 02 / Goat Filter
+App para Windows que aplica **perfis de cor por jogo** e restaura as configurações originais ao sair.
 
-**Aberto a estágios em desenvolvimento de software e automação.** [Vamos conversar pelo LinkedIn](https://www.linkedin.com/in/gustavo-fidelis-b17051387/).
+`Windows` · `APIs de vídeo` &nbsp; | &nbsp; [Ver o app ↗](https://www.goatfilter.xyz) · [Explorar código ↗](https://github.com/Fidelisss07/GOAT-FILTER-)
+
+### 03 / Portfólio em WebGL
+Experimento de front-end com **escultura 3D procedural**, shaders e animação ligada à rolagem, com suporte a movimento reduzido.
+
+`WebGL` · `JavaScript` &nbsp; | &nbsp; [Explorar código ↗](https://github.com/Fidelisss07/gustavo-fidelis-portfolio)
+
+---
+
+**Aberto a estágios em desenvolvimento de software e automação.**
