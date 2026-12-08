@@ -8,25 +8,25 @@
   <a href="https://www.linkedin.com/in/gustavo-fidelis-b17051387/"><strong>LinkedIn ↗</strong></a>
 </p>
 
-Estudo Ciência da Computação na FIAP. Construo aplicações web de ponta a ponta, de lojas com pagamento e frete integrados a ferramentas de automação em Python.
+Faço software web e ferramentas de automação. Estudo Ciência da Computação na FIAP e já coloquei no ar lojas com pagamento e frete integrados.
 
-## Projetos selecionados
+## Projetos em destaque
 
-### 01 / DebugArena
-Uma plataforma para aprender programação investigando bugs. São **60 investigações em oito trilhas**, com uma bancada de código que roda testes para verificar a correção.
+[![DebugArena: aprenda programação investigando bugs](./assets/project-debugarena.svg)](https://debugarena-omega.vercel.app)
 
-`Next.js` · `TypeScript` &nbsp; | &nbsp; [Abrir demo ↗](https://debugarena-omega.vercel.app) · [Explorar código ↗](https://github.com/Fidelisss07/DebugArena)
+**60 investigações em oito trilhas.** Na bancada, você corrige o código e roda testes pra verificar a solução.  
+[**Abrir demo ↗**](https://debugarena-omega.vercel.app) · [Repositório](https://github.com/Fidelisss07/DebugArena) · `Next.js` `TypeScript`
 
-### 02 / Goat Filter
-App para Windows que aplica **perfis de cor por jogo** e restaura as configurações originais ao sair.
+[![Goat Filter: perfis de cor que acompanham o jogo](./assets/project-goat-filter.svg)](https://www.goatfilter.xyz)
 
-`Windows` · `APIs de vídeo` &nbsp; | &nbsp; [Ver o app ↗](https://www.goatfilter.xyz) · [Explorar código ↗](https://github.com/Fidelisss07/GOAT-FILTER-)
+**Um perfil de cor por jogo.** O app aplica o ajuste no Windows e restaura as cores originais ao sair.  
+[**Ver o app ↗**](https://www.goatfilter.xyz) · [Repositório](https://github.com/Fidelisss07/GOAT-FILTER-) · `Windows` `APIs de vídeo`
 
-### 03 / Portfólio em WebGL
-Experimento de front-end com **escultura 3D procedural**, shaders e animação ligada à rolagem, com suporte a movimento reduzido.
+[![Portfólio em WebGL: escultura 3D no navegador](./assets/project-webgl.svg)](https://github.com/Fidelisss07/gustavo-fidelis-portfolio)
 
-`WebGL` · `JavaScript` &nbsp; | &nbsp; [Explorar código ↗](https://github.com/Fidelisss07/gustavo-fidelis-portfolio)
+**Geometria, shaders e rolagem.** A escultura é gerada no navegador, com uma opção de movimento reduzido.  
+[**Ver código e documentação ↗**](https://github.com/Fidelisss07/gustavo-fidelis-portfolio) · `WebGL` `JavaScript`
 
 ---
 
-**Aberto a estágios em desenvolvimento de software e automação.**
+**Aberto a estágios em desenvolvimento de software e automação.** [Vamos conversar ↗](https://www.linkedin.com/in/gustavo-fidelis-b17051387/)
